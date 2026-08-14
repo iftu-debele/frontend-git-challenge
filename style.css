@@ -52,10 +52,48 @@ ul{
 li{
     display:flex;
     justify-content:space-between;
+    align-items:center;
     background:white;
     padding:12px;
     margin-bottom:10px;
     border-radius:5px;
+    gap:10px;
+}
+
+.task-text{
+    flex:1;
+    word-break:break-word;
+}
+
+li.completed .task-text{
+    text-decoration:line-through;
+    color:#888;
+}
+
+.task-actions{
+    display:flex;
+    gap:8px;
+}
+
+.task-actions button{
+    padding:6px 12px;
+    font-size:0.85rem;
+}
+
+.complete-btn{
+    background:#16a34a;
+}
+
+.complete-btn:hover{
+    background:#15803d;
+}
+
+.delete-btn{
+    background:#dc2626;
+}
+
+.delete-btn:hover{
+    background:#b91c1c;
 }
 
 .statistics{
